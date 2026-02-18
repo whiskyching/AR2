@@ -1,0 +1,91 @@
+import type { Product } from './types';
+
+export const products: Product[] = [
+  {
+    id: 'tshirt-unisex',
+    name: '經典圓領 T 恤',
+    nameEn: 'Unisex Crew Neck T-Shirt',
+    category: 'tshirt',
+    basePrice: 450,
+    image: '/products/tshirt.png',
+    embroideryArea: { x: 0.25, y: 0.15, width: 0.5, height: 0.25 },
+    colors: [
+      { id: 'white', name: '白色', hex: '#FFFFFF' },
+      { id: 'black', name: '黑色', hex: '#1a1a1a' },
+      { id: 'navy', name: '海軍藍', hex: '#1e3a5f' },
+      { id: 'gray', name: '灰色', hex: '#6b7280' },
+      { id: 'red', name: '紅色', hex: '#dc2626' },
+      { id: 'forest', name: '森林綠', hex: '#166534' },
+    ],
+    sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL'],
+  },
+  {
+    id: 'hoodie-unisex',
+    name: '連帽外套',
+    nameEn: 'Unisex Hoodie',
+    category: 'hoodie',
+    basePrice: 890,
+    image: '/products/hoodie.png',
+    embroideryArea: { x: 0.25, y: 0.12, width: 0.5, height: 0.2 },
+    colors: [
+      { id: 'black', name: '黑色', hex: '#1a1a1a' },
+      { id: 'navy', name: '海軍藍', hex: '#1e3a5f' },
+      { id: 'gray', name: '灰色', hex: '#6b7280' },
+      { id: 'burgundy', name: '酒紅色', hex: '#722f37' },
+    ],
+    sizes: ['S', 'M', 'L', 'XL', '2XL'],
+  },
+  {
+    id: 'cap-baseball',
+    name: '棒球帽',
+    nameEn: 'Baseball Cap',
+    category: 'cap',
+    basePrice: 380,
+    image: '/products/cap.png',
+    embroideryArea: { x: 0.2, y: 0.1, width: 0.6, height: 0.35 },
+    colors: [
+      { id: 'black', name: '黑色', hex: '#1a1a1a' },
+      { id: 'navy', name: '海軍藍', hex: '#1e3a5f' },
+      { id: 'white', name: '白色', hex: '#FFFFFF' },
+      { id: 'red', name: '紅色', hex: '#dc2626' },
+    ],
+    sizes: ['均碼'],
+  },
+  {
+    id: 'polo-classic',
+    name: '經典 Polo 衫',
+    nameEn: 'Classic Polo Shirt',
+    category: 'polo',
+    basePrice: 680,
+    image: '/products/polo.png',
+    embroideryArea: { x: 0.3, y: 0.2, width: 0.4, height: 0.15 },
+    colors: [
+      { id: 'white', name: '白色', hex: '#FFFFFF' },
+      { id: 'black', name: '黑色', hex: '#1a1a1a' },
+      { id: 'navy', name: '海軍藍', hex: '#1e3a5f' },
+      { id: 'burgundy', name: '酒紅色', hex: '#722f37' },
+    ],
+    sizes: ['S', 'M', 'L', 'XL'],
+  },
+  {
+    id: 'tote-bag',
+    name: '帆布托特包',
+    nameEn: 'Canvas Tote Bag',
+    category: 'tote',
+    basePrice: 320,
+    image: '/products/tote.png',
+    embroideryArea: { x: 0.2, y: 0.25, width: 0.6, height: 0.3 },
+    colors: [
+      { id: 'natural', name: '米色', hex: '#f5f5dc' },
+      { id: 'black', name: '黑色', hex: '#1a1a1a' },
+      { id: 'navy', name: '海軍藍', hex: '#1e3a5f' },
+    ],
+    sizes: ['均碼'],
+  },
+];
+
+export const embroideryPricing = {
+  standard: 150,
+  premium: 280,
+  '3d': 450,
+};
